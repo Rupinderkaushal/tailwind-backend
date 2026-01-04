@@ -51,7 +51,7 @@ app.get("/getBanners",async(req,res)=>{
 })
 app.get("/",(req,res)=>{
     try {
-        req.send("API is working")
+        res.send("API is working")
     } catch (error) {
         console.log("error",error)
     }
